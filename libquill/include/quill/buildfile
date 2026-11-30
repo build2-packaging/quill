@@ -38,12 +38,7 @@ if $config.libquill.disable_file_info
 if $config.libquill.enable_assertions
   lib{quill}: cxx.export.poptions += -DQUILL_ENABLE_ASSERTIONS
 
-if ($cxx.target.class == 'windows')
-{
-  if ($cxx.target.system == 'mingw32')
-    lib{quill}: cxx.export.libs += -lucrtbase
-}
-else
+if ($cxx.target.class != 'windows')
 {
   cxx.libs += -pthread
   lib{quill}: cxx.export.libs += -pthread

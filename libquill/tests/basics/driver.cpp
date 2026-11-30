@@ -9,7 +9,7 @@
 #undef NDEBUG
 #include <cassert>
 
-static_assert (quill::Version == 130100);
+static_assert (quill::Version == 140000);
 
 int
 main ()
@@ -29,7 +29,7 @@ main ()
         "%Y-%m-%d %H:%M:%S.%Qms",
         quill::Timezone::GmtTime,
         false},
-      quill::ClockSourceType::System));
+      quill::ClockSource::system ()));
 
   log->set_log_level (quill::LogLevel::TraceL3);
 
