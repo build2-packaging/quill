@@ -1,7 +1,8 @@
 # libquill - A C++ library
 
 This is a `build2` package for the [`Quill`](https://github.com/odygrd/quill)
-C++ library. It provides high-performance asynchronous logging.
+C++ library, an easy-to-use, low-latency asynchronous C++17 logging and metrics
+library.
 
 
 ## Usage
@@ -29,7 +30,7 @@ lib{quill}
 
 ### Importable targets description
 
-* `quill` - Asynchronous low latency C++ logging library.
+* `quill` - Easy-to-use, low-latency asynchronous C++17 logging and metrics library.
 
 
 ## Configuration variables

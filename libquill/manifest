@@ -4,8 +4,9 @@ version: 14.1.0
 type: lib,binless
 language: c++
 project: quill
-summary:  Asynchronous low latency C++ logging library
+summary: Easy-to-use, low-latency asynchronous C++17 logging and metrics library
 license: MIT
+topics: logging, asynchronous logging, low latency, structured logging, metrics
 package-description-file: PACKAGE-README.md
 url: https://github.com/odygrd/quill
 doc-url: https://quillcpp.readthedocs.io/en/latest/

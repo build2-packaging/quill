@@ -1,4 +1,4 @@
-# Quill - Asynchronous low latency C++ logging library.
+# Quill - Easy-to-use, low-latency asynchronous C++17 logging and metrics library
 
 This is a [`build2`](https://build2.org/) package repository for [`Quill`](https://github.com/odygrd/quill)
 
