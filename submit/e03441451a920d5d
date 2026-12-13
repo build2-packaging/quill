@@ -1,0 +1,9 @@
+: 1
+name: libquill
+version: 14.1.0
+type: lib,binless
+language: c++
+project: quill
+summary: Easy-to-use, low-latency asynchronous C++17 logging and metrics\
+ library
+license: MIT
