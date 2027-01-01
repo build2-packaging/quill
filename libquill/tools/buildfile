@@ -1,0 +1,6 @@
+# Install the source of quill-cat, which prints compact log files, for users to
+# compile.
+#
+./: file{quill_cat.cpp}
+
+file{*.cpp}: install = share/quill/
