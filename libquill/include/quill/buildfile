@@ -1,5 +1,7 @@
 intf_libs = # Interface dependencies.
-#import xxxx_libs += libhello%lib{hello}
+
+if $config.libquill.fmt_external
+  import intf_libs += fmt%lib{fmt}
 
 lib{quill}: {hxx ixx txx}{**} $intf_libs
 
@@ -37,6 +39,9 @@ if $config.libquill.disable_file_info
 
 if $config.libquill.enable_assertions
   lib{quill}: cxx.export.poptions += -DQUILL_ENABLE_ASSERTIONS
+
+if $config.libquill.fmt_external
+  lib{quill}: cxx.export.poptions += -DQUILL_FMT_EXTERNAL
 
 if ($cxx.target.class != 'windows')
 {

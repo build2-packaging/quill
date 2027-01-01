@@ -9,7 +9,7 @@
 #undef NDEBUG
 #include <cassert>
 
-static_assert (quill::Version == 140100);
+static_assert (quill::Version == 150000);
 
 int
 main ()

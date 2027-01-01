@@ -10,7 +10,7 @@ library.
 To start using `libquill` in your project, add the following [`depends`](https://build2.org/bpkg/doc/build2-package-manager-manual.xhtml#manifest-package-depends) value to your [`manifest`](https://build2.org/bpkg/doc/build2-package-manager-manual.xhtml#manifests), adjusting the version constraint as appropriate:
 
 ```
-depends: libquill ^14.1.0
+depends: libquill ^15.0.0
 ```
 
 Then import the library in your `buildfile`:
@@ -46,6 +46,7 @@ This package provides the following configuration variables:
 [bool] config.libquill.detailed_function_name ?= false
 [bool] config.libquill.disable_file_info ?= false
 [bool] config.libquill.enable_assertions ?= false
+[bool] config.libquill.fmt_external ?= false
 ```
 
 ### Configuration variables description
@@ -58,3 +59,4 @@ This package provides the following configuration variables:
 * `detailed_function_name` - Whether to use detailed function names such as `__PRETTY_FUNCTION__` or `__FUNCSIG__` instead of `__FUNCTION__` in `LOG_*` macros.
 * `disable_file_info` - Whether to disable the use of `__FILE__` and `__LINE__` in `LOG_*` macros when file name and line number metadata are not needed.
 * `enable_assertions` - Whether to enable Quill assertions in release builds.
+* `fmt_external` - Whether to use the `fmt` package instead of the {fmt} that is bundled with Quill.
